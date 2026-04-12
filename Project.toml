@@ -21,7 +21,7 @@ Coverage = "1.8"
 OpenSSL = "1"
 PrecompileTools = "1"
 ProtoBuf = "1.2"
-TranscodingStreams = "0.9"
+TranscodingStreams = "0.9, 0.10, 0.11"
 julia = "1.10"
 
 [extras]
